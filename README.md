@@ -20,7 +20,7 @@
 | 📍 HQ | Indore, Madhya Pradesh |                                             
 | 🗓️ Founded | January 2023 |    
 | 🛍️ Categories | Electronics, Fashion, Beauty, Sports |
-| 🏙️ Cities Served | Indore, Bhopal, Jabalpur, Gwalior, Ujjain |
+| 🏙️ Cities Served | Indore, Bhopal, Jabalpur, Gwalior, Ujjain |   
 | 📦 Total Transactions | 21,345 |    
 | 👥 Unique Customers | 1,232 |
 
